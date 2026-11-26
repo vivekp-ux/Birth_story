@@ -145,7 +145,7 @@ function PdfPreviewPageContent() {
         doc.text(val, cardX + 10, yPos + 5);
       };
 
-      drawMomentsField("First Feed:", form.firstCryTime || "—", cardY + 22);
+      drawMomentsField("First Cry:", form.firstCryTime || "—", cardY + 22);
       drawMomentsField("Birth Weight:", form.birthWeight ? `${form.birthWeight} kg` : "—", cardY + 36);
       drawMomentsField("Height:", form.height ? `${form.height} cm` : "—", cardY + 50);
       drawMomentsField("Latitude:", form.latitude ? `${form.latitude}° N` : "—", cardY + 64);
@@ -668,7 +668,7 @@ function PageInside({ form, accentHex }: { form: StoryForm; accentHex: string })
 
           <div className="space-y-4">
             <div>
-              <p className="font-semibold text-[13px] text-[#111]">First Feed:</p>
+              <p className="font-semibold text-[13px] text-[#111]">First Cry:</p>
               <p className="font-bold text-[15px]" style={{ color: accentHex }}>
                 {form.firstCryTime || "—"}
               </p>
