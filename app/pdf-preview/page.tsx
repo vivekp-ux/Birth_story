@@ -668,6 +668,12 @@ function PageInside({ form, accentHex }: { form: StoryForm; accentHex: string })
 
           <div className="space-y-4">
             <div>
+  <p className="font-semibold text-[13px] text-[#111]">Baby Name:</p>
+  <p className="font-bold text-[15px]" style={{ color: accentHex }}>
+    {form.babyName || "—"}
+  </p>
+</div>
+            <div>
               <p className="font-semibold text-[13px] text-[#111]">First Cry:</p>
               <p className="font-bold text-[15px]" style={{ color: accentHex }}>
                 {form.firstCryTime || "—"}
