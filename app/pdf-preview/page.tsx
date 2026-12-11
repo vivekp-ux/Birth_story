@@ -853,7 +853,14 @@ function PageStory({ form, accentHex, storyImage }: { form: StoryForm; accentHex
                   waiting excitedly to meet you.
                 </p>
               )}
-            </div>
+                          {form.otherFamily?.trim() && (
+                <p style={{ marginTop: "1px", marginBottom: "1px" }}>
+                  Other:{" "}
+                  <span className="font-semibold" style={{ color: accentHex }}>
+                    {form.otherFamily.trim()}
+                  </span>
+                </p>
+              )}</div>
 
             {form.roomType && (
               <div>
